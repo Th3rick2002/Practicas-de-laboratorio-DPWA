@@ -1,0 +1,35 @@
+## --- JetBrains Rider / IntelliJ ---
+.idea/
+*.sln.iml
+*.user
+*.suo
+# Archivos temporales de Rider
+.attached_files/
+.shelf/
+
+## --- Carpetas de Compilación y Salida ---
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+
+## --- Archivos de Publicación y Runtime ---
+publish/
+*.publishsettings
+# Ignoramos secretos locales
+appsettings.Development.json
+UserSecrets.json
+
+## --- Paquetes y Herramientas ---
+.nuget/
+packages/
+*.nuget.props
+*.nuget.targets
+# Si usas Rider con frontend
+node_modules/
+.npm/
+
+## --- Sistema y Logs ---
+*.log
+.DS_Store
+Thumbs.db
